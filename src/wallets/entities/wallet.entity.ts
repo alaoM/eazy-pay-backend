@@ -17,7 +17,7 @@ export class Wallet {
   @Column({ type: 'text' })
   userId: string;
 
-  @Column('double', { default: 0.0 })
+  @Column('float', { default: 0.0 })
   balance: number;
 
   @Column({ type: 'text', default: 'NGN' })

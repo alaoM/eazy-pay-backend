@@ -71,7 +71,7 @@ __decorate([
     __metadata("design:type", String)
 ], User.prototype, "kycTier", void 0);
 __decorate([
-    (0, typeorm_1.Column)('double', { default: 0.0 }),
+    (0, typeorm_1.Column)('float', { default: 0.0 }),
     __metadata("design:type", Number)
 ], User.prototype, "balance", void 0);
 __decorate([
@@ -103,7 +103,7 @@ __decorate([
     __metadata("design:type", String)
 ], User.prototype, "otpCode", void 0);
 __decorate([
-    (0, typeorm_1.Column)({ type: 'datetime', nullable: true }),
+    (0, typeorm_1.Column)({ type: 'timestamp', nullable: true }),
     __metadata("design:type", Date)
 ], User.prototype, "otpExpiry", void 0);
 exports.User = User = __decorate([

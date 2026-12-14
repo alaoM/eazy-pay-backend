@@ -24,10 +24,10 @@ export class Transaction {
   @Column({ type: 'text', default: 'SUCCESS' })
   status: TransactionStatus;
 
-  @Column('double')
+  @Column('float')
   amount: number;
 
-  @Column('double', { default: 0.0 })
+  @Column('float', { default: 0.0 })
   fee: number;
 
   @Index()

@@ -41,7 +41,7 @@ __decorate([
     __metadata("design:type", String)
 ], Card.prototype, "secretSeed", void 0);
 __decorate([
-    (0, typeorm_1.Column)('double', { default: 5000.0 }),
+    (0, typeorm_1.Column)('float', { default: 5000.0 }),
     __metadata("design:type", Number)
 ], Card.prototype, "pinThreshold", void 0);
 __decorate([

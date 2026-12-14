@@ -31,7 +31,7 @@ export class Card {
   @Column({ type: 'text' })
   secretSeed: string; // Unique card HMAC seed
 
-  @Column('double', { default: 5000.0 })
+  @Column('float', { default: 5000.0 })
   pinThreshold: number; // Transactions above this amount require PIN
 
   @CreateDateColumn()

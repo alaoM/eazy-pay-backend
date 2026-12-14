@@ -32,11 +32,11 @@ __decorate([
     __metadata("design:type", String)
 ], Transaction.prototype, "status", void 0);
 __decorate([
-    (0, typeorm_1.Column)('double'),
+    (0, typeorm_1.Column)('float'),
     __metadata("design:type", Number)
 ], Transaction.prototype, "amount", void 0);
 __decorate([
-    (0, typeorm_1.Column)('double', { default: 0.0 }),
+    (0, typeorm_1.Column)('float', { default: 0.0 }),
     __metadata("design:type", Number)
 ], Transaction.prototype, "fee", void 0);
 __decorate([

@@ -41,7 +41,7 @@ export class Merchant {
   @Column()
   passwordHash: string;
 
-  @Column('double', { default: 0.0 })
+  @Column('float', { default: 0.0 })
   balance: number;
 
   @Column({ type: 'text', nullable: true })
@@ -56,6 +56,6 @@ export class Merchant {
   @Column({ type: 'text', nullable: true })
   otpCode: string;
 
-  @Column({ type: 'datetime', nullable: true })
+  @Column({ type: 'timestamp', nullable: true })
   otpExpiry: Date;
 }
